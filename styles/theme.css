@@ -1,0 +1,31 @@
+:root {
+  /* --- Primary Blue Theme --- */
+  --green-primary: 210, 90%, 55%;   /* #1E90FF */
+  --green-hover: 210, 90%, 50%;
+  --green-active: 210, 90%, 45%;
+  --green-shade-0: 210, 90%, 35%;
+
+  /* --- Text Colors --- */
+  --text-primary: 0, 0%, 100%;      /* White text */
+  --text-secondary: 210, 30%, 85%;  /* Light blue-gray */
+
+  /* --- Background Colors --- */
+  --bg-primary: 210, 70%, 20%;      /* Dark blue background */
+  --bg-secondary: 210, 60%, 25%;    /* Slightly lighter blue */
+  --bg-tertiary: 210, 50%, 30%;     /* Mid blue tone */
+
+  /* --- Border Colors --- */
+  --border-primary: 210, 40%, 50%;
+  --border-secondary: 210, 30%, 35%;
+
+  /* --- Danger / Warning --- */
+  --danger-primary: 0, 80%, 60%;    /* Red alert */
+  --danger-hover: 0, 80%, 55%;
+  --danger-active: 0, 80%, 50%;
+  --danger-shade-0: 0, 80%, 40%;
+
+  --warning-primary: 45, 100%, 60%; /* Yellow warning */
+  --warning-hover: 45, 100%, 55%;
+  --warning-active: 45, 100%, 50%;
+  --warning-shade-0: 45, 100%, 40%;
+}

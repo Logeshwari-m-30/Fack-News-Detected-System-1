@@ -1,0 +1,14 @@
+@import './theme.css';
+
+*{ box-sizing: border-box; }
+body{ margin:0; font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto; background:var(--bg-primary); color:var(--text-primary); }
+.container{ max-width:980px; margin:2.5rem auto; padding:1rem; }
+.input-card{ background:var(--bg-secondary); padding:16px; border-radius:12px; box-shadow: 0 6px 18px rgba(114, 78, 213, 0.25); }
+.input-card textarea, .input-card input{ width:100%; margin-top:8px; padding:10px; border-radius:8px; border:1px solid rgba(102, 111, 220, 0.04); background:rgba(210, 50%, 15%); color:var(--text-primary); }
+.btn{ margin-top:10px; background: hsl(var(--green-primary)); color: hsl(var(--text-primary)); border:none; padding:10px 14px; border-radius:8px; cursor:pointer; font-weight:700; }
+.error{ color: hsl(var(--danger-primary)); margin-top:10px; }
+.result-card{ margin-top:16px; padding:16px; background:var(--bg-tertiary); border-radius:12px; border:1px solid hsl(var(--border-primary)); }
+.result-card.good{ border-left:4px solid hsl(var(--green-primary)); }
+.result-card.warn{ border-left:4px solid hsl(var(--warning-primary)); }
+.result-card.bad{ border-left:4px solid hsl(var(--danger-primary)); }
+.ai{ white-space:pre-wrap; background:rgba(255,255,255,0.02); padding:12px; border-radius:8px; }
